@@ -1,5 +1,5 @@
 def greet(name):
-    return f"Hi, {name}!"
+    return f"Hello there, {name}!"
 
 def shout(text):
     return text.upper() + "!!!!!"
